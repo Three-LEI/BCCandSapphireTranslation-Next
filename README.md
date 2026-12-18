@@ -33,7 +33,7 @@
 ## 新版 Updater 的字典与更新规则
 
 - **字典仍然只从旧仓库读取**：`Three-LEI/BCCandSapphireTranslation` 的 `main` 分支的 `Replace_Map.json`、`ZyName.json`。本仓库不保存、也不发布这两份字典的副本；新字典仍按原方式只改旧仓库。
-- **新版运行组件从本仓库的 `updater/` 读取**：上面 `updater/` 表的 9 个文件（8 个组件/文件 + `updater_log.txt`）。全部只通过 `https://gh-proxy.org/` 与 `https://hk.gh-proxy.org/` 访问，不直连。
+- **新版运行组件从本仓库的 `updater/` 读取**：上面 `updater/` 表的 8 个文件（7 个组件 + + `updater_log.txt`）。全部只通过 `https://gh-proxy.org/` 与 `https://hk.gh-proxy.org/` 访问，不直连。
 - 普通文件（`MyHookDll.dll`、`hostscript.jsx`、`ZayuDictionaryEditor.exe`、`Injector.exe`、两份字典）仍按原流程静默更新/待重启或关闭相关程序后重试。
 - `CEP.zip`、`ZaYuPluginCollector.aex`、`version.dll` 已纳入「有更新 !」：检测不需要权限；用户点击确认后，`Updater.exe` 通过 Windows 的 `runas`（UAC）申请一次管理员权限，由提权后的同一 Updater 进程写入这些系统目录。若用户拒绝 UAC 或取消，不会写入任何受保护文件，并给出提示。更新 CEP/AEX 前请关闭 AE / PR；更新 version.dll 前请关闭相关 BorisFX 程序，否则可能需要重启后再点更新。完成后重启 AE / PR。
 - `dist/Updater.exe` 自身不自动替换（正在运行的文件无法安全自覆盖）；需要更新 Updater 时，重新构建并发布新版安装器。
