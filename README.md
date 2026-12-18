@@ -1,14 +1,14 @@
-# 杂鱼-蓝宝石&BCC汉化 · Next（v 0.1.4）
+# 杂鱼-蓝宝石&BCC汉化 · Next（v 0.1.5）
 
-**当前版本：`v 0.1.4`（2026-12-18）**
+**当前版本：`v 0.1.5`（2026-12-18）**
 
 这是「杂鱼-蓝宝石&BCC汉化」新版的发布与在线更新仓库。旧仓库 [`Three-LEI/BCCandSapphireTranslation`](https://github.com/Three-LEI/BCCandSapphireTranslation) **保持原样，不能改动**：旧版用户的 Updater 仍然只访问旧仓库，继续使用旧版 MyHookDll、hostscript 和老字典。
 
 ## 安装新版
 
-下载 `dist/Zayu_Installer_v0.1.4.exe`，以管理员身份运行，再用新版安装器完成安装。安装后重启 AE / Premiere Pro，CEP 主面板最右侧会显示浅色、横向收窄的版本号 `v 0.1.4`。
+下载 `dist/Zayu_Installer_v0.1.5.exe`，以管理员身份运行，再用新版安装器完成安装。安装后重启 AE / Premiere Pro，CEP 主面板最右侧会显示浅色、横向收窄的版本号 `v 0.1.5`。
 
-- 旧版用户不会被自动强制升级到新版；要升级到 `v 0.1.4`，需要运行上面的新版安装器。
+- 旧版用户不会被自动强制升级到新版；要升级到 `v 0.1.5`，需要运行上面的新版安装器。
 - 不要为了新版去修改旧仓库，也不要把新版 MyHookDll/Updater 上传到旧仓库。旧版 Updater 会把那种变化当成普通更新推给旧版用户。
 - 新版安装器会把 CEP 压缩包另存为公共目录的 `CEP.zip`，供新版 Updater 与远端 `updater/CEP.zip` 比较。
 
@@ -25,8 +25,8 @@
 | `updater/version.dll` | BorisFX 帮助程序的自适应版本补丁库 | 新版 Updater 自动检查；应用到安装器识别到的所有副本，应用时请求 UAC 管理员权限 |
 | `updater/updater_log.txt` | 「有更新 !」提示的日期和说明 | 新版 Updater 读取 |
 | `dist/Updater.exe` | 本版 Updater；仅随安装器/仓库留档 | 不自动自替换自己 |
-| `dist/Zayu_Installer_v0.1.4.exe` | 新版完整安装器 | 新用户 / 旧版用户升级 |
-| `VERSION.txt` | 版本号 `v 0.1.4` | 人读 / 对账 |
+| `dist/Zayu_Installer_v0.1.5.exe` | 新版完整安装器 | 新用户 / 旧版用户升级 |
+| `VERSION.txt` | 版本号 `v 0.1.5` | 人读 / 对账 |
 | `RELEASE_NOTES.md` | 版本说明 | 人读 |
 | `SHA256SUMS.txt` | 本仓库发布文件校验值 | 人读 / 校验 |
 
@@ -41,7 +41,7 @@
 
 ## 版本与发布约定
 
-- 对外显示格式固定为：`v 主版本.次版本.修订号`，例如 `v 0.1.4`。CEP 主面板末尾的浅色版本号、`VERSION.txt`、CEP manifest 的扩展版本保持一致。
+- 对外显示格式固定为：`v 主版本.次版本.修订号`，例如 `v 0.1.5`。CEP 主面板末尾的浅色版本号、`VERSION.txt`、CEP manifest 的扩展版本保持一致。
 - 只在本仓库保存**可发布的运行时成品**。不要上传完整源码、激活码、密钥、用户字典或用户数据。
 - 更新字典：只改旧仓库的 `Replace_Map.json` / `ZyName.json`（新版 Updater 仍会读取）。
 - 更新 MyHookDll / hostscript / 字典编辑器 / 注入器：更新本仓库 `updater/` 对应文件并更新 `updater_log.txt`（最后一行格式 `YYYY-MM-DD|说明`）。
